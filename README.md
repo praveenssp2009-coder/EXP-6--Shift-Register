@@ -20,9 +20,11 @@ else Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
 Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
+<img width="1055" height="577" alt="rtl6" src="https://github.com/user-attachments/assets/bf3cf5c2-a9d8-40aa-ba48-034d3474299c" />
 
 Testbench Program
 
+<img width="1600" height="876" alt="test 6" src="https://github.com/user-attachments/assets/3ce0c6d3-2658-47b7-9b50-e57b2255f374" />
 
 
 
@@ -83,6 +85,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1600" height="545" alt="output 6" src="https://github.com/user-attachments/assets/241c7ee0-80c6-4ce6-a3a9-f45f5099ec96" />
 
 
 ## Viva-Voce Questions
